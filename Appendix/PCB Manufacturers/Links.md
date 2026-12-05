@@ -1,4 +1,3 @@
-Manufacturer
 [Schweizer]:    https://schweizer.ag/en/technologies-solutions/pcb-technologies/semiconductor-embedding-systems/p2-pack
 [Eurocircuits]: https://be.eurocircuits.com/shop/assembly/configurepcb.aspx
 [PCBWay]:       https://www.pcbway.es/
@@ -11,6 +10,5 @@ Manufacturer
 [Lab Circuits]: https://www.lab-circuits.com/es/
 [Somacis]:      https://www.somacis.com/
 
-Assembly
 [TEF]:    https://tefmontajes.com/
 [JLCPCB]: https://jlcpcb.com/
