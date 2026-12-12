@@ -9,6 +9,5 @@
 [Desay SV]:     https://en.desaysv.com/
 [Lab Circuits]: https://www.lab-circuits.com/es/
 [Somacis]:      https://www.somacis.com/
-
-[TEF]:    https://tefmontajes.com/
-[JLCPCB]: https://jlcpcb.com/
+[Sierra]:       https://www.protoexpress.com/
+[TEF]:          https://tefmontajes.com/
